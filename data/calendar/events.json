@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T11:03:56+08:00",
-  "today_bj": "2026-11-30",
-  "horizon_end": "2027-01-14",
+  "generated_at": "2026-12-01T18:19:20+08:00",
+  "today_bj": "2026-12-01",
+  "horizon_end": "2027-01-15",
   "events": [
     {
       "date": "2026-10-01",
@@ -875,7 +875,7 @@
       "source": "Nasdaq earnings calendar",
       "note": "美东盘前",
       "previous": "$2.36",
-      "consensus": "$2.69",
+      "consensus": "$2.66",
       "tags": [],
       "priority": "中",
       "links": [
@@ -1399,6 +1399,63 @@
           "url": "https://www.census.gov/econ/bfs/index.html"
         }
       ]
+    },
+    {
+      "date": "2027-01-15",
+      "time_bj": "05:30",
+      "category": "宏观",
+      "title": "美联储 H.4.1（资产负债表）",
+      "url": "https://www.federalreserve.gov/releases/h41/",
+      "source": "Federal Reserve H.4.1",
+      "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "高",
+      "links": [
+        {
+          "source": "Federal Reserve H.4.1",
+          "url": "https://www.federalreserve.gov/releases/h41/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "time_bj": "21:30",
+      "category": "宏观",
+      "title": "2026年12月零售和餐饮销售",
+      "url": "https://www.census.gov/retail",
+      "source": "Census economic indicators calendar",
+      "note": "美东 8:30 AM December 2026。原名：Advance Monthly Sales for Retail and Food Services",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/retail"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "time_bj": "23:00",
+      "category": "宏观",
+      "title": "制造业与贸易库存和销售",
+      "url": "https://www.census.gov/mtis/",
+      "source": "Census economic indicators calendar",
+      "note": "美东 10:00 AM November 2026。原名：Manufacturing and Trade: Inventories and Sales",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/mtis/"
+        }
+      ]
     }
   ],
   "sources": [
@@ -1412,7 +1469,7 @@
       "name": "Census",
       "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
       "status": "ok",
-      "detail": "5 条"
+      "detail": "7 条"
     },
     {
       "name": "FOMC",
@@ -1424,13 +1481,13 @@
       "name": "H.4.1",
       "url": "https://www.federalreserve.gov/releases/h41/",
       "status": "ok",
-      "detail": "6 条"
+      "detail": "7 条"
     },
     {
       "name": "美联储讲话",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "status": "partial",
-      "detail": "1 条；2027-january: HTTP Error 404: Not Found"
+      "detail": "1 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
     },
     {
       "name": "Nasdaq 财报",
