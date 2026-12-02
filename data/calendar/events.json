@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T18:19:20+08:00",
-  "today_bj": "2026-12-01",
-  "horizon_end": "2027-01-15",
+  "generated_at": "2026-12-03T01:10:08+08:00",
+  "today_bj": "2026-12-03",
+  "horizon_end": "2027-01-17",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,158 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-01",
-      "time_bj": "",
-      "category": "宏观",
-      "title": "JOLTS 发布",
-      "url": "https://fred.stlouisfed.org/release?rid=192",
-      "source": "FRED release dates",
-      "note": "JOLTS",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "FRED release dates",
-          "url": "https://fred.stlouisfed.org/release?rid=192"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "time_bj": "",
-      "category": "财报",
-      "title": "BHP Group Limited（BHP）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "",
-      "previous": "N/A",
-      "consensus": "",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "time_bj": "",
-      "category": "财报",
-      "title": "Marvell Technology, Inc.（MRVL）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘后",
-      "previous": "$0.62",
-      "consensus": "$0.79",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "time_bj": "23:00",
-      "category": "大事",
-      "title": "美联储讲话",
-      "url": "https://financialservices.house.gov/",
-      "source": "Federal Reserve calendar",
-      "note": "美东 10:00 a.m.。原名：Hearing on Oversight of Prudential Regulators",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "低",
-      "links": [
-        {
-          "source": "Federal Reserve calendar",
-          "url": "https://financialservices.house.gov/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "time_bj": "",
-      "category": "财报",
-      "title": "Bank Of Montreal（BMO）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘前",
-      "previous": "$2.36",
-      "consensus": "$2.66",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "time_bj": "",
-      "category": "财报",
-      "title": "Bank of Nova Scotia (The)（BNS）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘前。日期不一样：Nasdaq earnings calendar写的是 2026-12-02，Nasdaq earnings calendar写的是 2026-12-03",
-      "previous": "$1.39",
-      "consensus": "$1.54",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "time_bj": "",
-      "category": "财报",
-      "title": "Salesforce, Inc.（CRM）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘后",
-      "previous": "$2.66",
-      "consensus": "$2.41",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "time_bj": "21:30",
-      "category": "宏观",
-      "title": "GDP",
-      "url": "https://www.bea.gov/news/schedule",
-      "source": "BEA Release Schedule",
-      "note": "美东 8:30 AM。原名：GDP by County and Personal Income by County, 2025",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "BEA Release Schedule",
-          "url": "https://www.bea.gov/news/schedule"
-        }
-      ]
-    },
-    {
       "date": "2026-12-03",
       "time_bj": "",
       "category": "财报",
@@ -952,6 +800,25 @@
       "note": "美东盘前",
       "previous": "$2.76",
       "consensus": "$2.94",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Nasdaq earnings calendar",
+          "url": "https://www.nasdaq.com/market-activity/earnings"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "time_bj": "",
+      "category": "财报",
+      "title": "Toronto Dominion Bank (The)（TD）财报",
+      "url": "https://www.nasdaq.com/market-activity/earnings",
+      "source": "Nasdaq earnings calendar",
+      "note": "美东盘前",
+      "previous": "$1.57",
+      "consensus": "$1.76",
       "tags": [],
       "priority": "中",
       "links": [
@@ -996,6 +863,25 @@
         {
           "source": "Federal Reserve H.4.1",
           "url": "https://www.federalreserve.gov/releases/h41/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time_bj": "",
+      "category": "财报",
+      "title": "BHP Group Limited（BHP）财报",
+      "url": "https://www.nasdaq.com/market-activity/earnings",
+      "source": "Nasdaq earnings calendar",
+      "note": "",
+      "previous": "N/A",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Nasdaq earnings calendar",
+          "url": "https://www.nasdaq.com/market-activity/earnings"
         }
       ]
     },
@@ -1169,6 +1055,46 @@
         {
           "source": "FRED release dates",
           "url": "https://fred.stlouisfed.org/release?rid=46"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time_bj": "",
+      "category": "财报",
+      "title": "埃森哲（ACN）财报",
+      "url": "https://www.nasdaq.com/market-activity/earnings",
+      "source": "Nasdaq earnings calendar",
+      "note": "美东盘前。原名：Accenture plc",
+      "previous": "$3.94",
+      "consensus": "$3.91",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Nasdaq earnings calendar",
+          "url": "https://www.nasdaq.com/market-activity/earnings"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time_bj": "",
+      "category": "财报",
+      "title": "美光（MU）财报",
+      "url": "https://www.nasdaq.com/market-activity/earnings",
+      "source": "Nasdaq earnings calendar",
+      "note": "美东盘后。原名：Micron Technology, Inc.",
+      "previous": "$4.61",
+      "consensus": "$37.95",
+      "tags": [
+        "半导体"
+      ],
+      "priority": "高",
+      "links": [
+        {
+          "source": "Nasdaq earnings calendar",
+          "url": "https://www.nasdaq.com/market-activity/earnings"
         }
       ]
     },
@@ -1463,7 +1389,7 @@
       "name": "BEA",
       "url": "https://www.bea.gov/news/schedule",
       "status": "ok",
-      "detail": "6 条"
+      "detail": "5 条"
     },
     {
       "name": "Census",
@@ -1487,13 +1413,13 @@
       "name": "美联储讲话",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "status": "partial",
-      "detail": "1 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
+      "detail": "0 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
     },
     {
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "ok",
-      "detail": "10 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
+      "detail": "8 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
     },
     {
       "name": "盈利笔记财报日",
@@ -1511,7 +1437,7 @@
       "name": "FRED 发布日",
       "url": "https://fred.stlouisfed.org/docs/api/fred/",
       "status": "ok",
-      "detail": "CPI 1 天；PPI 1 天；Employment Situation 1 天；JOLTS 1 天"
+      "detail": "CPI 1 天；PPI 1 天；Employment Situation 1 天；JOLTS 0 天"
     },
     {
       "name": "初请失业金",
