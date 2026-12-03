@@ -20,3 +20,4 @@ date,text,source
 2026-11-26,"监控失败：xml.etree.ElementTree.ParseError: no element found: line 1, column 0（exit=1）",美港股公告 2026-11-26.md
 2026-11-27,监控失败：TimeoutError: The read operation timed out（exit=1）,美港股公告 2026-11-27.md
 2026-11-30,"- Robinhood Markets, Inc.（HOOD）｜Malka Meyer｜Director｜交易日 2026-11-25｜240,500 股｜均价 $62｜金额 $14,996,970｜[Form 4](https://www.sec.gov/Archives/edgar/data/1783879/000110465926132872/0001104659-26-132872-index.htm)",美港股公告 2026-11-30.md
+2026-12-02,"监控失败：xml.etree.ElementTree.ParseError: no element found: line 1, column 0（exit=1）",美港股公告 2026-12-02.md
