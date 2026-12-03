@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T01:10:08+08:00",
-  "today_bj": "2026-12-03",
-  "horizon_end": "2027-01-17",
+  "generated_at": "2026-12-04T05:16:54+08:00",
+  "today_bj": "2026-12-04",
+  "horizon_end": "2027-01-18",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,44 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-03",
-      "time_bj": "",
-      "category": "财报",
-      "title": "Royal Bank Of Canada（RY）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘前",
-      "previous": "$2.76",
-      "consensus": "$2.94",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time_bj": "",
-      "category": "财报",
-      "title": "Toronto Dominion Bank (The)（TD）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘前",
-      "previous": "$1.57",
-      "consensus": "$1.76",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
       "date": "2026-12-04",
       "time_bj": "",
       "category": "宏观",
@@ -844,25 +806,6 @@
         {
           "source": "FRED release dates",
           "url": "https://fred.stlouisfed.org/release?rid=50"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time_bj": "05:30",
-      "category": "宏观",
-      "title": "美联储 H.4.1（资产负债表）",
-      "url": "https://www.federalreserve.gov/releases/h41/",
-      "source": "Federal Reserve H.4.1",
-      "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "Federal Reserve H.4.1",
-          "url": "https://www.federalreserve.gov/releases/h41/"
         }
       ]
     },
@@ -1067,7 +1010,7 @@
       "source": "Nasdaq earnings calendar",
       "note": "美东盘前。原名：Accenture plc",
       "previous": "$3.94",
-      "consensus": "$3.91",
+      "consensus": "$3.90",
       "tags": [],
       "priority": "中",
       "links": [
@@ -1407,7 +1350,7 @@
       "name": "H.4.1",
       "url": "https://www.federalreserve.gov/releases/h41/",
       "status": "ok",
-      "detail": "7 条"
+      "detail": "6 条"
     },
     {
       "name": "美联储讲话",
@@ -1419,7 +1362,7 @@
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "ok",
-      "detail": "8 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
+      "detail": "6 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
     },
     {
       "name": "盈利笔记财报日",
