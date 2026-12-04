@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:16:54+08:00",
+  "generated_at": "2026-12-04T18:53:26+08:00",
   "today_bj": "2026-12-04",
   "horizon_end": "2027-01-18",
   "events": [
@@ -964,6 +964,44 @@
       ]
     },
     {
+      "date": "2026-12-12",
+      "time_bj": "03:00",
+      "category": "大事",
+      "title": "美联储讲话：支付",
+      "url": "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/",
+      "source": "Federal Reserve calendar",
+      "note": "Discussion - Governor Christopher J. Waller At the Atlantic Council's 2026 Transatlantic Forum on GeoEconomics, Miami, Fla. 美东 2:00 p.m.。原名：Payments",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Federal Reserve calendar",
+          "url": "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "time_bj": "03:15",
+      "category": "大事",
+      "title": "美联储讲话",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "source": "Federal Reserve calendar",
+      "note": "Speech - Governor Lisa D. Cook At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE), New York, N.Y. 美东 2:15 p.m.。原名：Continuous Improvement in Financial Stability Analysis",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Federal Reserve calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "time_bj": "",
       "category": "财报",
@@ -1356,7 +1394,7 @@
       "name": "美联储讲话",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "status": "partial",
-      "detail": "0 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
+      "detail": "2 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
     },
     {
       "name": "Nasdaq 财报",
