@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T18:53:26+08:00",
-  "today_bj": "2026-12-04",
-  "horizon_end": "2027-01-18",
+  "generated_at": "2026-12-05T11:15:30+08:00",
+  "today_bj": "2026-12-05",
+  "horizon_end": "2027-01-19",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,25 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-04",
-      "time_bj": "",
-      "category": "宏观",
-      "title": "Employment Situation 发布",
-      "url": "https://fred.stlouisfed.org/release?rid=50",
-      "source": "FRED release dates",
-      "note": "Employment Situation",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "FRED release dates",
-          "url": "https://fred.stlouisfed.org/release?rid=50"
-        }
-      ]
-    },
-    {
       "date": "2026-12-08",
       "time_bj": "",
       "category": "财报",
@@ -915,7 +896,7 @@
       "source": "Nasdaq earnings calendar",
       "note": "美东盘后",
       "previous": "$4.34",
-      "consensus": "$4.89",
+      "consensus": "$4.88",
       "tags": [],
       "priority": "中",
       "links": [
@@ -1418,7 +1399,7 @@
       "name": "FRED 发布日",
       "url": "https://fred.stlouisfed.org/docs/api/fred/",
       "status": "ok",
-      "detail": "CPI 1 天；PPI 1 天；Employment Situation 1 天；JOLTS 0 天"
+      "detail": "CPI 1 天；PPI 1 天；Employment Situation 0 天；JOLTS 0 天"
     },
     {
       "name": "初请失业金",
