@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T11:15:30+08:00",
-  "today_bj": "2026-12-05",
-  "horizon_end": "2027-01-19",
+  "generated_at": "2026-12-06T10:55:06+08:00",
+  "today_bj": "2026-12-06",
+  "horizon_end": "2027-01-20",
   "events": [
     {
       "date": "2026-10-01",
@@ -1344,6 +1344,25 @@
           "url": "https://www.census.gov/mtis/"
         }
       ]
+    },
+    {
+      "date": "2027-01-20",
+      "time_bj": "21:30",
+      "category": "宏观",
+      "title": "2026年12月新屋开工",
+      "url": "https://www.census.gov/construction/nrc",
+      "source": "Census economic indicators calendar",
+      "note": "美东 8:30 AM December 2026。原名：New Residential Construction (Building Permits, Housing Starts, and Housing Completions)",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/construction/nrc"
+        }
+      ]
     }
   ],
   "sources": [
@@ -1357,7 +1376,7 @@
       "name": "Census",
       "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
       "status": "ok",
-      "detail": "7 条"
+      "detail": "8 条"
     },
     {
       "name": "FOMC",
