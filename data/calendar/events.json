@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T10:57:52+08:00",
-  "today_bj": "2026-12-07",
-  "horizon_end": "2027-01-21",
+  "generated_at": "2026-12-08T15:22:25+08:00",
+  "today_bj": "2026-12-08",
+  "horizon_end": "2027-01-22",
   "events": [
     {
       "date": "2026-10-01",
@@ -896,7 +896,7 @@
       "source": "Nasdaq earnings calendar",
       "note": "美东盘后",
       "previous": "$4.34",
-      "consensus": "$4.88",
+      "consensus": "$4.90",
       "tags": [],
       "priority": "中",
       "links": [
@@ -1363,6 +1363,25 @@
           "url": "https://www.census.gov/construction/nrc"
         }
       ]
+    },
+    {
+      "date": "2027-01-22",
+      "time_bj": "05:30",
+      "category": "宏观",
+      "title": "美联储 H.4.1（资产负债表）",
+      "url": "https://www.federalreserve.gov/releases/h41/",
+      "source": "Federal Reserve H.4.1",
+      "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "高",
+      "links": [
+        {
+          "source": "Federal Reserve H.4.1",
+          "url": "https://www.federalreserve.gov/releases/h41/"
+        }
+      ]
     }
   ],
   "sources": [
@@ -1388,7 +1407,7 @@
       "name": "H.4.1",
       "url": "https://www.federalreserve.gov/releases/h41/",
       "status": "ok",
-      "detail": "6 条"
+      "detail": "7 条"
     },
     {
       "name": "美联储讲话",
