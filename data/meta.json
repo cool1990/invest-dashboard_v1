@@ -682,8 +682,8 @@
     "name": "盈利跟踪",
     "source": "Hermes 早晨笔记 inbox/notes/每日/盈利跟踪_YYYY-MM-DD.md 或 美港股盈利跟踪_YYYY-MM-DD.md",
     "history_start": "2026-09-09",
-    "history_end": "2026-12-06",
-    "rows": 2052,
+    "history_end": "2026-12-07",
+    "rows": 2074,
     "events": 31,
     "files": {
       "daily": "earnings/daily.csv",
@@ -728,7 +728,7 @@
       "note": "月度数据，按期间覆盖；空的全月数字不会抹掉已有值。"
     }
   },
-  "notes_asof": "2026-12-06",
+  "notes_asof": "2026-12-07",
   "derived_refresh": {
     "ok": true,
     "fetched_at": "2026-12-07T02:59:50Z"
@@ -736,9 +736,9 @@
   "filings": {
     "name": "公告和新闻稿",
     "source": "inbox/notes/每日/美港股公告 与 美港股新闻稿",
-    "history_end": "2026-12-06",
-    "announcements": 126,
-    "press": 203,
+    "history_end": "2026-12-07",
+    "announcements": 127,
+    "press": 205,
     "files": {
       "announcements": "filings/announcements.csv",
       "press": "filings/press.csv",
