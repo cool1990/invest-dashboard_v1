@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T15:22:25+08:00",
-  "today_bj": "2026-12-08",
-  "horizon_end": "2027-01-22",
+  "generated_at": "2026-12-09T14:18:41+08:00",
+  "today_bj": "2026-12-09",
+  "horizon_end": "2027-01-23",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,44 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-08",
-      "time_bj": "",
-      "category": "财报",
-      "title": "BHP Group Limited（BHP）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "",
-      "previous": "N/A",
-      "consensus": "",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time_bj": "21:30",
-      "category": "宏观",
-      "title": "2026年10月国际贸易（商品和服务）",
-      "url": "https://www.bea.gov/news/schedule",
-      "source": "BEA Release Schedule",
-      "note": "美东 8:30 AM。原名：U.S. International Trade in Goods and Services, October 2026",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "BEA Release Schedule",
-          "url": "https://www.bea.gov/news/schedule"
-        }
-      ]
-    },
-    {
       "date": "2026-12-09",
       "time_bj": "",
       "category": "大事",
@@ -1389,7 +1351,7 @@
       "name": "BEA",
       "url": "https://www.bea.gov/news/schedule",
       "status": "ok",
-      "detail": "5 条"
+      "detail": "4 条"
     },
     {
       "name": "Census",
@@ -1419,7 +1381,7 @@
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "ok",
-      "detail": "6 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
+      "detail": "5 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
     },
     {
       "name": "盈利笔记财报日",
