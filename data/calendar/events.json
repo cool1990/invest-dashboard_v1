@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T14:18:41+08:00",
-  "today_bj": "2026-12-09",
-  "horizon_end": "2027-01-23",
+  "generated_at": "2026-12-10T18:06:17+08:00",
+  "today_bj": "2026-12-10",
+  "horizon_end": "2027-01-24",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,46 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-09",
-      "time_bj": "",
-      "category": "大事",
-      "title": "FOMC 会议（含经济预测摘要）",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "source": "Federal Reserve FOMC calendars",
-      "note": "会议日落在北京时间同一天；声明通常在美东下午，具体钟点以当天新闻稿为准",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "Federal Reserve FOMC calendars",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time_bj": "",
-      "category": "财报",
-      "title": "博通（AVGO）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘后。原名：Broadcom Inc.",
-      "previous": "$1.61",
-      "consensus": "$3.45",
-      "tags": [
-        "半导体"
-      ],
-      "priority": "高",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
       "date": "2026-12-10",
       "time_bj": "",
       "category": "宏观",
@@ -979,6 +939,25 @@
         {
           "source": "FRED release dates",
           "url": "https://fred.stlouisfed.org/release?rid=46"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time_bj": "",
+      "category": "财报",
+      "title": "BHP Group Limited（BHP）财报",
+      "url": "https://www.nasdaq.com/market-activity/earnings",
+      "source": "Nasdaq earnings calendar",
+      "note": "",
+      "previous": "N/A",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Nasdaq earnings calendar",
+          "url": "https://www.nasdaq.com/market-activity/earnings"
         }
       ]
     },
@@ -1363,7 +1342,7 @@
       "name": "FOMC",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "ok",
-      "detail": "1 条"
+      "detail": "0 条"
     },
     {
       "name": "H.4.1",
