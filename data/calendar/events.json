@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T18:06:17+08:00",
-  "today_bj": "2026-12-10",
-  "horizon_end": "2027-01-24",
+  "generated_at": "2026-12-11T19:19:29+08:00",
+  "today_bj": "2026-12-11",
+  "horizon_end": "2027-01-25",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,82 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-10",
-      "time_bj": "",
-      "category": "宏观",
-      "title": "CPI 发布",
-      "url": "https://fred.stlouisfed.org/release?rid=10",
-      "source": "FRED release dates",
-      "note": "CPI",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "FRED release dates",
-          "url": "https://fred.stlouisfed.org/release?rid=10"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time_bj": "",
-      "category": "财报",
-      "title": "Costco Wholesale Corporation（COST）财报",
-      "url": "https://www.nasdaq.com/market-activity/earnings",
-      "source": "Nasdaq earnings calendar",
-      "note": "美东盘后",
-      "previous": "$4.34",
-      "consensus": "$4.90",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "Nasdaq earnings calendar",
-          "url": "https://www.nasdaq.com/market-activity/earnings"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time_bj": "21:30",
-      "category": "宏观",
-      "title": "个人收入与支出",
-      "url": "https://www.bea.gov/news/schedule",
-      "source": "BEA Release Schedule",
-      "note": "美东 8:30 AM。原名：Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "BEA Release Schedule",
-          "url": "https://www.bea.gov/news/schedule"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time_bj": "05:30",
-      "category": "宏观",
-      "title": "美联储 H.4.1（资产负债表）",
-      "url": "https://www.federalreserve.gov/releases/h41/",
-      "source": "Federal Reserve H.4.1",
-      "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "Federal Reserve H.4.1",
-          "url": "https://www.federalreserve.gov/releases/h41/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-12",
       "time_bj": "03:00",
       "category": "大事",
@@ -962,6 +886,63 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "time_bj": "20:00",
+      "category": "大事",
+      "title": "美联储讲话：开幕致辞",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "source": "Federal Reserve calendar",
+      "note": "Speech - Vice Chair for Supervision Michelle W. Bowman At the Financial Stability Board Modernisation Virtual Outreach (Virtual) 美东 7:00 a.m.。原名：Opening Remarks (via pre-recorded video)",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Federal Reserve calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time_bj": "23:00",
+      "category": "大事",
+      "title": "美联储讲话",
+      "url": "https://www.banking.senate.gov/",
+      "source": "Federal Reserve calendar",
+      "note": "美东 10:00 a.m.。原名：Hearing on Oversight of Prudential Regulators",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Federal Reserve calendar",
+          "url": "https://www.banking.senate.gov/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time_bj": "22:00",
+      "category": "大事",
+      "title": "美联储讲话",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "source": "Federal Reserve calendar",
+      "note": "Speech - Vice Chair for Supervision Michelle W. Bowman At the Yale CEO Summit, New York, N.Y. 美东 9:00 a.m.。原名：Monetary Policy and Supervision and Regulation",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Federal Reserve calendar",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "time_bj": "",
       "category": "财报",
@@ -1028,6 +1009,25 @@
       "url": "https://www.bea.gov/news/schedule",
       "source": "BEA Release Schedule",
       "note": "美东 8:30 AM。原名：U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "BEA Release Schedule",
+          "url": "https://www.bea.gov/news/schedule"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time_bj": "23:00",
+      "category": "宏观",
+      "title": "Experimental Quarterly Consumer Spending by State",
+      "url": "https://www.bea.gov/news/schedule",
+      "source": "BEA Release Schedule",
+      "note": "美东 10:00 AM。原名：Experimental Quarterly Consumer Spending by State",
       "previous": "",
       "consensus": "",
       "tags": [],
@@ -1348,19 +1348,19 @@
       "name": "H.4.1",
       "url": "https://www.federalreserve.gov/releases/h41/",
       "status": "ok",
-      "detail": "7 条"
+      "detail": "6 条"
     },
     {
       "name": "美联储讲话",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "status": "partial",
-      "detail": "2 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
+      "detail": "5 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
     },
     {
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "ok",
-      "detail": "5 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
+      "detail": "4 条。接口每次大约返回 20 家，保留市值不低于 1000 亿美元的，以及半导体/AI 代码"
     },
     {
       "name": "盈利笔记财报日",
@@ -1378,7 +1378,7 @@
       "name": "FRED 发布日",
       "url": "https://fred.stlouisfed.org/docs/api/fred/",
       "status": "ok",
-      "detail": "CPI 1 天；PPI 1 天；Employment Situation 0 天；JOLTS 0 天"
+      "detail": "CPI 0 天；PPI 1 天；Employment Situation 0 天；JOLTS 0 天"
     },
     {
       "name": "初请失业金",
