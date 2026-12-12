@@ -184,3 +184,5 @@ date,kind,item_count,status,insider_count,source
 2026-12-09,press,2,PARTIAL,,美港股新闻稿 2026-12-09.md
 2026-12-10,announcement,1,OK,0,美港股公告 2026-12-10.md
 2026-12-10,press,0,OK,,美港股新闻稿 2026-12-10.md
+2026-12-11,announcement,0,NO_TRIGGER,0,美港股公告 2026-12-11.md
+2026-12-11,press,0,OK,,美港股新闻稿 2026-12-11.md
