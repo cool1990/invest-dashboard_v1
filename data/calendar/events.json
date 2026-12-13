@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T19:41:40+08:00",
-  "today_bj": "2026-12-12",
-  "horizon_end": "2027-01-26",
+  "generated_at": "2026-12-13T17:25:32+08:00",
+  "today_bj": "2026-12-13",
+  "horizon_end": "2027-01-27",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,44 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-12",
-      "time_bj": "03:00",
-      "category": "大事",
-      "title": "美联储讲话：支付",
-      "url": "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/",
-      "source": "Federal Reserve calendar",
-      "note": "Discussion - Governor Christopher J. Waller At the Atlantic Council's 2026 Transatlantic Forum on GeoEconomics, Miami, Fla. 美东 2:00 p.m.。原名：Payments",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "低",
-      "links": [
-        {
-          "source": "Federal Reserve calendar",
-          "url": "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time_bj": "03:15",
-      "category": "大事",
-      "title": "美联储讲话",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "source": "Federal Reserve calendar",
-      "note": "Speech - Governor Lisa D. Cook At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE), New York, N.Y. 美东 2:15 p.m.。原名：Continuous Improvement in Financial Stability Analysis",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "低",
-      "links": [
-        {
-          "source": "Federal Reserve calendar",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-        }
-      ]
-    },
-    {
       "date": "2026-12-14",
       "time_bj": "",
       "category": "财报",
@@ -1323,6 +1285,101 @@
           "url": "https://www.federalreserve.gov/releases/h41/"
         }
       ]
+    },
+    {
+      "date": "2027-01-27",
+      "time_bj": "",
+      "category": "大事",
+      "title": "FOMC 会议",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "source": "Federal Reserve FOMC calendars",
+      "note": "会议日落在北京时间同一天；声明通常在美东下午，具体钟点以当天新闻稿为准",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "高",
+      "links": [
+        {
+          "source": "Federal Reserve FOMC calendars",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "time_bj": "21:30",
+      "category": "宏观",
+      "title": "2026年12月经济指标预览",
+      "url": "https://www.census.gov/econ/indicators/",
+      "source": "Census economic indicators calendar",
+      "note": "美东 8:30 AM December 2026。原名：Advance Economic Indicators Report (International Trade, Retail, & Wholesale)",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/econ/indicators/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "time_bj": "21:30",
+      "category": "宏观",
+      "title": "2026年12月耐用品订单",
+      "url": "https://www.census.gov/manufacturing/m3/",
+      "source": "Census economic indicators calendar",
+      "note": "美东 8:30 AM December 2026。原名：Advance Report on Durable Goods--Manufacturers' Shipments, Inventories, and Orders",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/manufacturing/m3/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "time_bj": "23:00",
+      "category": "宏观",
+      "title": "2026年12月新屋销售",
+      "url": "https://www.census.gov/construction/nrs/",
+      "source": "Census economic indicators calendar",
+      "note": "美东 10:00 AM December 2026。原名：New Residential Sales",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/construction/nrs/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "time_bj": "23:00",
+      "category": "宏观",
+      "title": "钢材进口初值",
+      "url": "https://www.census.gov/foreign-trade/Press-Release/steel_index.html",
+      "source": "Census economic indicators calendar",
+      "note": "美东 10:00 AM December 2026。原名：Preliminary U.S. Imports for Consumption of Steel Products",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/foreign-trade/Press-Release/steel_index.html"
+        }
+      ]
     }
   ],
   "sources": [
@@ -1336,13 +1393,13 @@
       "name": "Census",
       "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
       "status": "ok",
-      "detail": "8 条"
+      "detail": "12 条"
     },
     {
       "name": "FOMC",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "ok",
-      "detail": "0 条"
+      "detail": "1 条"
     },
     {
       "name": "H.4.1",
@@ -1354,7 +1411,7 @@
       "name": "美联储讲话",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "status": "partial",
-      "detail": "5 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
+      "detail": "3 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
     },
     {
       "name": "Nasdaq 财报",
