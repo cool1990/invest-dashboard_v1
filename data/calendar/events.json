@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T09:11:59+08:00",
-  "today_bj": "2026-12-18",
-  "horizon_end": "2027-02-01",
+  "generated_at": "2026-12-19T09:03:40+08:00",
+  "today_bj": "2026-12-19",
+  "horizon_end": "2027-02-02",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,44 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-18",
-      "time_bj": "21:30",
-      "category": "宏观",
-      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-      "url": "https://www.bea.gov/news/schedule",
-      "source": "BEA Release Schedule",
-      "note": "美东 8:30 AM。原名：U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "BEA Release Schedule",
-          "url": "https://www.bea.gov/news/schedule"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time_bj": "23:00",
-      "category": "宏观",
-      "title": "Experimental Quarterly Consumer Spending by State",
-      "url": "https://www.bea.gov/news/schedule",
-      "source": "BEA Release Schedule",
-      "note": "美东 10:00 AM。原名：Experimental Quarterly Consumer Spending by State",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "中",
-      "links": [
-        {
-          "source": "BEA Release Schedule",
-          "url": "https://www.bea.gov/news/schedule"
-        }
-      ]
-    },
-    {
       "date": "2026-12-19",
       "time_bj": "00:00",
       "category": "大事",
@@ -1264,6 +1226,25 @@
           "url": "https://www.census.gov/construction/c30/c30index.html"
         }
       ]
+    },
+    {
+      "date": "2027-02-02",
+      "time_bj": "23:00",
+      "category": "宏观",
+      "title": "住房空置与自有住房率",
+      "url": "https://www.census.gov/housing/hvs/",
+      "source": "Census economic indicators calendar",
+      "note": "美东 10:00 AM Fourth Quarter 2026。原名：Housing Vacancies and Homeownership",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "低",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/housing/hvs/"
+        }
+      ]
     }
   ],
   "sources": [
@@ -1271,13 +1252,13 @@
       "name": "BEA",
       "url": "https://www.bea.gov/news/schedule",
       "status": "ok",
-      "detail": "4 条"
+      "detail": "2 条"
     },
     {
       "name": "Census",
       "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
       "status": "ok",
-      "detail": "13 条"
+      "detail": "14 条"
     },
     {
       "name": "FOMC",
@@ -1301,7 +1282,7 @@
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "failed",
-      "detail": "0 条；未抓到 2026-12-18 The read operation timed out；2026-12-19 The read operation timed out；2026-12-20 The read operation timed out；2026-12-21 The read operation timed out；2026-12-22 The read operation timed out；2026-12-23 The read operation timed out；2026-12-24 The read operation timed out；2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out"
+      "detail": "0 条；未抓到 2026-12-19 The read operation timed out；2026-12-20 The read operation timed out；2026-12-21 The read operation timed out；2026-12-22 The read operation timed out；2026-12-23 The read operation timed out；2026-12-24 The read operation timed out；2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out；2027-01-03 The read operation timed out"
     },
     {
       "name": "盈利笔记财报日",
