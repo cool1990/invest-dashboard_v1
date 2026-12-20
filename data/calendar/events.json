@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T09:03:40+08:00",
-  "today_bj": "2026-12-19",
-  "horizon_end": "2027-02-02",
+  "generated_at": "2026-12-20T08:24:43+08:00",
+  "today_bj": "2026-12-20",
+  "horizon_end": "2027-02-03",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,25 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-19",
-      "time_bj": "00:00",
-      "category": "大事",
-      "title": "美联储讲话",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "source": "Federal Reserve calendar",
-      "note": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark. 美东 11:00 a.m.。原名：Supervision and Regulation",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "低",
-      "links": [
-        {
-          "source": "Federal Reserve calendar",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-        }
-      ]
-    },
-    {
       "date": "2026-12-23",
       "time_bj": "21:30",
       "category": "宏观",
@@ -1245,6 +1226,25 @@
           "url": "https://www.census.gov/housing/hvs/"
         }
       ]
+    },
+    {
+      "date": "2027-02-03",
+      "time_bj": "23:00",
+      "category": "宏观",
+      "title": "2026年12月制造业出货、库存和订单",
+      "url": "https://www.census.gov/manufacturing/m3/",
+      "source": "Census economic indicators calendar",
+      "note": "美东 10:00 AM December 2026。原名：Full Report - Manufacturers' Shipments, Inventories and Orders",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/manufacturing/m3/"
+        }
+      ]
     }
   ],
   "sources": [
@@ -1258,7 +1258,7 @@
       "name": "Census",
       "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
       "status": "ok",
-      "detail": "14 条"
+      "detail": "15 条"
     },
     {
       "name": "FOMC",
@@ -1276,13 +1276,13 @@
       "name": "美联储讲话",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "status": "partial",
-      "detail": "1 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
+      "detail": "0 条；2027-january: HTTP Error 404: Not Found；2027-february: HTTP Error 404: Not Found"
     },
     {
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "failed",
-      "detail": "0 条；未抓到 2026-12-19 The read operation timed out；2026-12-20 The read operation timed out；2026-12-21 The read operation timed out；2026-12-22 The read operation timed out；2026-12-23 The read operation timed out；2026-12-24 The read operation timed out；2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out；2027-01-03 The read operation timed out"
+      "detail": "0 条；未抓到 2026-12-20 The read operation timed out；2026-12-21 The read operation timed out；2026-12-22 The read operation timed out；2026-12-23 The read operation timed out；2026-12-24 The read operation timed out；2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out；2027-01-03 The read operation timed out；2027-01-04 The read operation timed out"
     },
     {
       "name": "盈利笔记财报日",
