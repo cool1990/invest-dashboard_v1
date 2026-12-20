@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:15:07Z",
+  "updated_at": "2026-12-20T00:34:18Z",
   "history_start": "2022-01-01",
   "display_unit": "十亿美元",
   "spread_unit": "基点",
@@ -42,7 +42,7 @@
       "source_url": "https://fred.stlouisfed.org/series/WALCL",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:41Z",
+      "fetched_at": "2026-12-20T00:29:58Z",
       "file": "series/WALCL.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
@@ -58,14 +58,15 @@
       "frequency": "每周三",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/WDTGAL",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:41Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:29:58Z",
       "file": "series/WDTGAL.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "924399",
-      "observations": 259
+      "observations": 259,
+      "fetch_error": "WDTGAL 刷新失败：HTTP 403"
     },
     {
       "id": "RRPONTSYD",
@@ -76,14 +77,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:41Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:29:58Z",
       "file": "series/RRPONTSYD.csv",
       "last_obs_date": "2026-12-17",
       "last_date": "2026-12-17",
       "last_value": "19.502",
-      "observations": 1237
+      "observations": 1237,
+      "fetch_error": "RRPONTSYD 刷新失败：HTTP 403"
     },
     {
       "id": "WRBWFRBL",
@@ -94,14 +96,15 @@
       "frequency": "每周三",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/WRBWFRBL",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:41Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:29:58Z",
       "file": "series/WRBWFRBL.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "2919473",
-      "observations": 259
+      "observations": 259,
+      "fetch_error": "WRBWFRBL 刷新失败：HTTP 403"
     },
     {
       "id": "SOFR",
@@ -114,12 +117,12 @@
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:49Z",
+      "fetched_at": "2026-12-20T00:30:06Z",
       "file": "series/SOFR.csv",
-      "last_obs_date": "2026-12-16",
-      "last_date": "2026-12-16",
-      "last_value": "4.18",
-      "observations": 1236
+      "last_obs_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "last_value": "4.17",
+      "observations": 1237
     },
     {
       "id": "IORB",
@@ -130,14 +133,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/IORB",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:49Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:30:28Z",
       "file": "series/IORB.csv",
       "last_obs_date": "2026-12-18",
       "last_date": "2026-12-18",
       "last_value": "4.15",
-      "observations": 1813
+      "observations": 1813,
+      "fetch_error": "IORB 刷新失败：HTTP 403"
     },
     {
       "id": "EFFR",
@@ -148,14 +152,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/EFFR",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:50Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:30:33Z",
       "file": "series/EFFR.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "4.14",
-      "observations": 1242
+      "observations": 1242,
+      "fetch_error": "EFFR 刷新失败：HTTP 403"
     },
     {
       "id": "NFCI",
@@ -168,7 +173,7 @@
       "source_url": "https://fred.stlouisfed.org/series/NFCI",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:51Z",
+      "fetched_at": "2026-12-20T00:30:35Z",
       "file": "series/NFCI.csv",
       "last_obs_date": "2026-12-11",
       "last_date": "2026-12-11",
@@ -186,11 +191,11 @@
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:58Z",
+      "fetched_at": "2026-12-20T00:30:40Z",
       "file": "series/BAMLH0A0HYM2.csv",
-      "last_obs_date": "2026-12-16",
-      "last_date": "2026-12-16",
-      "last_value": "3.89",
+      "last_obs_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "last_value": "3.71",
       "observations": 786
     },
     {
@@ -202,14 +207,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:59Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:30:48Z",
       "file": "series/VIXCLS.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "23.77",
-      "observations": 1278
+      "observations": 1278,
+      "fetch_error": "VIXCLS 刷新失败：HTTP 403"
     },
     {
       "id": "ANFCI",
@@ -220,14 +226,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/ANFCI",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:13:59Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:30:56Z",
       "file": "series/ANFCI.csv",
       "last_obs_date": "2026-12-11",
       "last_date": "2026-12-11",
       "last_value": "-0.458",
-      "observations": 258
+      "observations": 258,
+      "fetch_error": "ANFCI 刷新失败：HTTP 403"
     },
     {
       "id": "STLFSI4",
@@ -238,14 +245,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:01Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:04Z",
       "file": "series/STLFSI4.csv",
       "last_obs_date": "2026-12-11",
       "last_date": "2026-12-11",
       "last_value": "-0.2243",
-      "observations": 258
+      "observations": 258,
+      "fetch_error": "STLFSI4 刷新失败：HTTP 403"
     },
     {
       "id": "STLFSI",
@@ -256,15 +264,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI",
-      "status": "discontinued",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:07Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:06Z",
       "file": null,
-      "last_obs_date": "2020-03-13",
-      "last_date": "2020-03-13",
-      "last_value": "-0.070",
+      "last_obs_date": null,
+      "last_date": "",
+      "last_value": null,
       "observations": 0,
-      "note": "FRED 仍能下载，但最后观测是 2020-03-13，早于 2022-01-01，没有写入 CSV。"
+      "fetch_error": "STLFSI 刷新失败：HTTP 403"
     },
     {
       "id": "WRESBAL",
@@ -275,14 +283,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:09Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:20Z",
       "file": "series/WRESBAL.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "2995713",
-      "observations": 259
+      "observations": 259,
+      "fetch_error": "WRESBAL 刷新失败：HTTP 403"
     },
     {
       "id": "WTREGEN",
@@ -293,14 +302,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:09Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:26Z",
       "file": "series/WTREGEN.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "849676",
-      "observations": 259
+      "observations": 259,
+      "fetch_error": "WTREGEN 刷新失败：HTTP 403"
     },
     {
       "id": "WLRRAOL",
@@ -311,14 +321,15 @@
       "frequency": "每周三",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/WLRRAOL",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:11Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:37Z",
       "file": "series/WLRRAOL.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "9871",
-      "observations": 259
+      "observations": 259,
+      "fetch_error": "WLRRAOL 刷新失败：HTTP 403"
     },
     {
       "id": "WCURCIR",
@@ -329,14 +340,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/WCURCIR",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:17Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:38Z",
       "file": "series/WCURCIR.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "2524291",
-      "observations": 259
+      "observations": 259,
+      "fetch_error": "WCURCIR 刷新失败：HTTP 403"
     },
     {
       "id": "SOFR1",
@@ -347,14 +359,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR1",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:18Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:53Z",
       "file": "series/SOFR1.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "4.12",
-      "observations": 1236
+      "observations": 1236,
+      "fetch_error": "SOFR1 刷新失败：HTTP 403"
     },
     {
       "id": "SOFR25",
@@ -365,14 +378,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR25",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:19Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:31:58Z",
       "file": "series/SOFR25.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "4.15",
-      "observations": 1236
+      "observations": 1236,
+      "fetch_error": "SOFR25 刷新失败：HTTP 403"
     },
     {
       "id": "SOFR75",
@@ -383,14 +397,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR75",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:20Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:32:08Z",
       "file": "series/SOFR75.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "4.23",
-      "observations": 1236
+      "observations": 1236,
+      "fetch_error": "SOFR75 刷新失败：HTTP 403"
     },
     {
       "id": "SOFR99",
@@ -401,14 +416,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR99",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:26Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:32:12Z",
       "file": "series/SOFR99.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "4.25",
-      "observations": 1236
+      "observations": 1236,
+      "fetch_error": "SOFR99 刷新失败：HTTP 403"
     },
     {
       "id": "SOFRVOL",
@@ -419,14 +435,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFRVOL",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:29Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:32:25Z",
       "file": "series/SOFRVOL.csv",
       "last_obs_date": "2026-12-16",
       "last_date": "2026-12-16",
       "last_value": "3297",
-      "observations": 1236
+      "observations": 1236,
+      "fetch_error": "SOFRVOL 刷新失败：HTTP 403"
     },
     {
       "id": "TOTBKCR",
@@ -437,14 +454,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/TOTBKCR",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:29Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:32:32Z",
       "file": "series/TOTBKCR.csv",
       "last_obs_date": "2026-12-02",
       "last_date": "2026-12-02",
       "last_value": "20196.3835",
-      "observations": 257
+      "observations": 257,
+      "fetch_error": "TOTBKCR 刷新失败：HTTP 403"
     },
     {
       "id": "TOTCI",
@@ -455,14 +473,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/TOTCI",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:29Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:32:43Z",
       "file": "series/TOTCI.csv",
       "last_obs_date": "2026-12-02",
       "last_date": "2026-12-02",
       "last_value": "3025.4539",
-      "observations": 257
+      "observations": 257,
+      "fetch_error": "TOTCI 刷新失败：HTTP 403"
     },
     {
       "id": "TLAACBW027SBOG",
@@ -473,14 +492,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/TLAACBW027SBOG",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:35Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:32:43Z",
       "file": "series/TLAACBW027SBOG.csv",
       "last_obs_date": "2026-12-02",
       "last_date": "2026-12-02",
       "last_value": "26283.1398",
-      "observations": 257
+      "observations": 257,
+      "fetch_error": "TLAACBW027SBOG 刷新失败：HTTP 403"
     },
     {
       "id": "CCLACBW027SBOG",
@@ -491,14 +511,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/CCLACBW027SBOG",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:37Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:33:01Z",
       "file": "series/CCLACBW027SBOG.csv",
       "last_obs_date": "2026-12-02",
       "last_date": "2026-12-02",
       "last_value": "1103.0558",
-      "observations": 257
+      "observations": 257,
+      "fetch_error": "CCLACBW027SBOG 刷新失败：HTTP 403"
     },
     {
       "id": "CREACBW027SBOG",
@@ -509,14 +530,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/CREACBW027SBOG",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:38Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:33:07Z",
       "file": "series/CREACBW027SBOG.csv",
       "last_obs_date": "2026-12-02",
       "last_date": "2026-12-02",
       "last_value": "3175.1244",
-      "observations": 257
+      "observations": 257,
+      "fetch_error": "CREACBW027SBOG 刷新失败：HTTP 403"
     },
     {
       "id": "DPSACBW027SBOG",
@@ -529,12 +551,12 @@
       "source_url": "https://fred.stlouisfed.org/series/DPSACBW027SBOG",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:39Z",
+      "fetched_at": "2026-12-20T00:33:13Z",
       "file": "series/DPSACBW027SBOG.csv",
-      "last_obs_date": "2026-12-02",
-      "last_date": "2026-12-02",
-      "last_value": "19929.1920",
-      "observations": 257
+      "last_obs_date": "2026-12-09",
+      "last_date": "2026-12-09",
+      "last_value": "19999.9830",
+      "observations": 258
     },
     {
       "id": "DPSLCBW027SBOG",
@@ -545,14 +567,15 @@
       "frequency": "每周",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DPSLCBW027SBOG",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:45Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:33:14Z",
       "file": "series/DPSLCBW027SBOG.csv",
       "last_obs_date": "2026-12-02",
       "last_date": "2026-12-02",
       "last_value": "12586.9222",
-      "observations": 257
+      "observations": 257,
+      "fetch_error": "DPSLCBW027SBOG 刷新失败：HTTP 403"
     },
     {
       "id": "DGS10",
@@ -565,12 +588,12 @@
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:47Z",
+      "fetched_at": "2026-12-20T00:33:36Z",
       "file": "series/DGS10.csv",
-      "last_obs_date": "2026-12-16",
-      "last_date": "2026-12-16",
-      "last_value": "4.90",
-      "observations": 1238
+      "last_obs_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "last_value": "4.99",
+      "observations": 1239
     },
     {
       "id": "DGS2",
@@ -583,12 +606,12 @@
       "source_url": "https://fred.stlouisfed.org/series/DGS2",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:48Z",
+      "fetched_at": "2026-12-20T00:33:42Z",
       "file": "series/DGS2.csv",
-      "last_obs_date": "2026-12-16",
-      "last_date": "2026-12-16",
-      "last_value": "4.71",
-      "observations": 1238
+      "last_obs_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "last_value": "4.81",
+      "observations": 1239
     },
     {
       "id": "DFII10",
@@ -601,12 +624,12 @@
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:49Z",
+      "fetched_at": "2026-12-20T00:33:44Z",
       "file": "series/DFII10.csv",
-      "last_obs_date": "2026-12-16",
-      "last_date": "2026-12-16",
-      "last_value": "2.81",
-      "observations": 1238
+      "last_obs_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "last_value": "2.86",
+      "observations": 1239
     },
     {
       "id": "T10YIE",
@@ -617,14 +640,15 @@
       "frequency": "每个交易日",
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/T10YIE",
-      "status": "ok",
-      "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:54Z",
+      "status": "fetch_failed",
+      "last_fetch_ok": false,
+      "fetched_at": "2026-12-20T00:33:44Z",
       "file": "series/T10YIE.csv",
       "last_obs_date": "2026-12-17",
       "last_date": "2026-12-17",
       "last_value": "2.13",
-      "observations": 1239
+      "observations": 1239,
+      "fetch_error": "T10YIE 刷新失败：HTTP 403"
     },
     {
       "id": "T10Y2Y",
@@ -637,12 +661,12 @@
       "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:57Z",
+      "fetched_at": "2026-12-20T00:33:47Z",
       "file": "series/T10Y2Y.csv",
-      "last_obs_date": "2026-12-17",
-      "last_date": "2026-12-17",
-      "last_value": "0.18",
-      "observations": 1239
+      "last_obs_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "last_value": "0.17",
+      "observations": 1240
     },
     {
       "id": "DTWEXBGS",
@@ -655,7 +679,7 @@
       "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "status": "ok",
       "last_fetch_ok": true,
-      "fetched_at": "2026-12-18T01:14:57Z",
+      "fetched_at": "2026-12-20T00:33:53Z",
       "file": "series/DTWEXBGS.csv",
       "last_obs_date": "2026-12-11",
       "last_date": "2026-12-11",
@@ -730,8 +754,16 @@
   },
   "notes_asof": "2026-12-18",
   "derived_refresh": {
-    "ok": true,
-    "fetched_at": "2026-12-18T01:15:07Z"
+    "ok": false,
+    "fetched_at": "2026-12-20T00:34:18Z",
+    "failed": [
+      "WDTGAL",
+      "RRPONTSYD",
+      "WRBWFRBL",
+      "IORB",
+      "EFFR"
+    ],
+    "note": "这些序列本次没有刷新，周三表和利差表保持原文件：WDTGAL、RRPONTSYD、WRBWFRBL、IORB、EFFR"
   },
   "filings": {
     "name": "公告和新闻稿",
