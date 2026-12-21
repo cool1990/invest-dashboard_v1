@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T08:24:43+08:00",
-  "today_bj": "2026-12-20",
-  "horizon_end": "2027-02-03",
+  "generated_at": "2026-12-21T08:56:56+08:00",
+  "today_bj": "2026-12-21",
+  "horizon_end": "2027-02-04",
   "events": [
     {
       "date": "2026-10-01",
@@ -1245,6 +1245,25 @@
           "url": "https://www.census.gov/manufacturing/m3/"
         }
       ]
+    },
+    {
+      "date": "2027-02-04",
+      "time_bj": "21:30",
+      "category": "宏观",
+      "title": "2026年12月国际贸易（商品和服务）",
+      "url": "https://www.census.gov/foreign-trade/",
+      "source": "Census economic indicators calendar",
+      "note": "美东 8:30 AM December 2026。原名：U.S. International Trade in Goods and Services",
+      "previous": "",
+      "consensus": "",
+      "tags": [],
+      "priority": "中",
+      "links": [
+        {
+          "source": "Census economic indicators calendar",
+          "url": "https://www.census.gov/foreign-trade/"
+        }
+      ]
     }
   ],
   "sources": [
@@ -1258,7 +1277,7 @@
       "name": "Census",
       "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
       "status": "ok",
-      "detail": "15 条"
+      "detail": "16 条"
     },
     {
       "name": "FOMC",
@@ -1282,7 +1301,7 @@
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "failed",
-      "detail": "0 条；未抓到 2026-12-20 The read operation timed out；2026-12-21 The read operation timed out；2026-12-22 The read operation timed out；2026-12-23 The read operation timed out；2026-12-24 The read operation timed out；2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out；2027-01-03 The read operation timed out；2027-01-04 The read operation timed out"
+      "detail": "0 条；未抓到 2026-12-21 The read operation timed out；2026-12-22 The read operation timed out；2026-12-23 The read operation timed out；2026-12-24 The read operation timed out；2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out；2027-01-03 The read operation timed out；2027-01-04 The read operation timed out；2027-01-05 The read operation timed out"
     },
     {
       "name": "盈利笔记财报日",
