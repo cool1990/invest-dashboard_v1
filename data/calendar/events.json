@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T10:12:11+08:00",
-  "today_bj": "2026-12-24",
-  "horizon_end": "2027-02-07",
+  "generated_at": "2026-12-25T10:06:46+08:00",
+  "today_bj": "2026-12-25",
+  "horizon_end": "2027-02-08",
   "events": [
     {
       "date": "2026-10-01",
@@ -791,25 +791,6 @@
       ]
     },
     {
-      "date": "2026-12-25",
-      "time_bj": "05:30",
-      "category": "宏观",
-      "title": "美联储 H.4.1（资产负债表）",
-      "url": "https://www.federalreserve.gov/releases/h41/",
-      "source": "Federal Reserve H.4.1",
-      "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
-      "previous": "",
-      "consensus": "",
-      "tags": [],
-      "priority": "高",
-      "links": [
-        {
-          "source": "Federal Reserve H.4.1",
-          "url": "https://www.federalreserve.gov/releases/h41/"
-        }
-      ]
-    },
-    {
       "date": "2027-01-01",
       "time_bj": "05:30",
       "category": "宏观",
@@ -1270,7 +1251,7 @@
       "name": "H.4.1",
       "url": "https://www.federalreserve.gov/releases/h41/",
       "status": "ok",
-      "detail": "7 条"
+      "detail": "6 条"
     },
     {
       "name": "美联储讲话",
@@ -1282,7 +1263,7 @@
       "name": "Nasdaq 财报",
       "url": "https://api.nasdaq.com/api/calendar/earnings",
       "status": "failed",
-      "detail": "0 条；未抓到 2026-12-24 The read operation timed out；2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out；2027-01-03 The read operation timed out；2027-01-04 The read operation timed out；2027-01-05 The read operation timed out；2027-01-06 The read operation timed out；2027-01-07 The read operation timed out；2027-01-08 The read operation timed out"
+      "detail": "0 条；未抓到 2026-12-25 The read operation timed out；2026-12-26 The read operation timed out；2026-12-27 The read operation timed out；2026-12-28 The read operation timed out；2026-12-29 The read operation timed out；2026-12-30 The read operation timed out；2026-12-31 The read operation timed out；2027-01-01 The read operation timed out；2027-01-02 The read operation timed out；2027-01-03 The read operation timed out；2027-01-04 The read operation timed out；2027-01-05 The read operation timed out；2027-01-06 The read operation timed out；2027-01-07 The read operation timed out；2027-01-08 The read operation timed out；2027-01-09 The read operation timed out"
     },
     {
       "name": "盈利笔记财报日",
